@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![make.fun bounty](https://make.fun/badge/best-soccer-game-20261207-1600/bounty)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![make.fun entry](https://make.fun/badge/best-soccer-game-20261207-1600/entry)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/Iyannn11/soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/Iyannn11/soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 # GOLDEN BOOT DERBY — Last-Minute Thunder
 
